@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Arqueo de Oficina</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <a href="../../index.html" class="back-link">Volver al menú</a>
+        <header>
+            <img src="../../assets/logo-empresa.png" alt="Logo empresa" class="logo" onerror="this.style.display='none'">
+            <h1>Arqueo de Oficina</h1>
+        </header>
+
+        <form id="formOficina">
+            <div class="form-section">
+                <h2>Información general</h2>
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha" required>
+                <label for="inicio">Hora de inicio:</label>
+                <input type="time" id="inicio" name="inicio" required>
+                <label for="fin">Hora de fin:</label>
+                <input type="time" id="fin" name="fin" required>
+                <label for="area">Área que ejecuta:</label>
+                <input type="text" id="area" name="area" placeholder="Ej: Administración" required>
+            </div>
+            <div class="form-section">
+                <h2>Detalle de oficina</h2>
+                <label for="cajaChica">Caja chica (€):</label>
+                <input type="number" id="cajaChica" name="cajaChica" step="0.01" value="0.00">
+                <label for="gastos">Gastos del día (€):</label>
+                <input type="number" id="gastos" name="gastos" step="0.01" value="0.00">
+            </div>
+            <div class="form-section">
+                <h2>Firmas</h2>
+                <label for="firma1">Firma responsable 1:</label>
+                <input type="text" id="firma1" name="firma1">
+                <label for="firma2">Firma responsable 2:</label>
+                <input type="text" id="firma2" name="firma2">
+            </div>
+            <div class="button-group">
+                <button type="button" id="guardarBtn" class="secondary">💾 Guardar borrador</button>
+                <button type="button" id="generarBtn">📄 Generar PDF</button>
+            </div>
+        </form>
+
+        <footer>
+            <p>Versión 1.0</p>
+        </footer>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        document.getElementById('guardarBtn').addEventListener('click', function() {
+            const datos = obtenerDatosFormulario('formOficina');
+            guardarBorrador('arqueoOficina', datos);
+        });
+
+        document.getElementById('generarBtn').addEventListener('click', function() {
+            alert('Función de PDF pendiente de implementar para este tipo.');
+        });
+    </script>
+</body>
+</html>

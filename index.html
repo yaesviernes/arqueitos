@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Arqueos Múltiples</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2c3e50">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="assets/logo-empresa.png" alt="Logo empresa" class="logo" onerror="this.style.display='none'">
+            <h1>Herramienta de Arqueo</h1>
+            <p>Selecciona el tipo de arqueo</p>
+        </header>
+
+        <div class="menu-grid">
+            <div class="menu-item" onclick="window.location.href='./forms/boveda/index.html';">
+                <div class="icon">💰</div>
+                <span>Arqueo de Bóveda</span>
+            </div>
+        
+            <div class="menu-item" onclick="window.location.href='./forms/oficina/index.html';">
+                <div class="icon">🏦</div>
+                <span>Arqueo de Oficina</span>
+            </div>
+        </div>
+
+        <footer>
+            <p>Versión 1.0 · Con conexión a internet</p>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
